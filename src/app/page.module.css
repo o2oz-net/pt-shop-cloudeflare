@@ -1,0 +1,81 @@
+.hero {
+  position: relative;
+  overflow: hidden;
+  min-height: 68vh;
+  display: flex;
+  align-items: center;
+  background: radial-gradient(
+    120% 120% at 12% 8%,
+    #12716a 0%,
+    var(--color-forest) 38%,
+    var(--color-forest-dark) 100%
+  );
+  color: #fff;
+}
+
+.heroInner {
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 72px 24px;
+}
+
+.eyebrow {
+  font-size: 0.86rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: 12px;
+}
+
+.brandName {
+  font-size: clamp(2.6rem, 6vw, 4.4rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  margin-bottom: 16px;
+}
+
+.headline {
+  font-size: clamp(1.2rem, 2vw, 1.6rem);
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.subline {
+  max-width: 36rem;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.card {
+  padding: 24px;
+}
+
+.cardTitle {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 1.15rem;
+  color: var(--color-forest-dark);
+  margin-bottom: 8px;
+}
+
+.cardDesc {
+  color: var(--color-muted);
+  font-size: 0.94rem;
+}
+
+@media (max-width: 800px) {
+  .heroInner {
+    padding: 56px 16px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,21 @@
+name = "pt-shop-cloudflare"
+main = ".open-next/worker.js"
+compatibility_date = "2026-11-17"
+compatibility_flags = ["nodejs_compat", "global_fetch_strictly_public"]
+upload_source_maps = true
+
+# Git/Workers Builds 로 연결된 Worker 이름·라우트와 동일하게 유지
+routes = [
+  { pattern = "pt-shop.o2oz.net/*", zone_name = "o2oz.net" },
+  { pattern = "ptshop.o2oz.net/*", zone_name = "o2oz.net" }
+]
+
+[assets]
+directory = ".open-next/assets"
+binding = "ASSETS"
+
+[observability]
+enabled = true
+
+[vars]
+APP_ENV = "production"
